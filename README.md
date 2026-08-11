@@ -1,4 +1,8 @@
-<h1> Detecção de Fraudes em Transações </h1>
+# Detecção de Fraudes em Transações 
+
+![Badges](https://img.shields.io/badge/IFNMG-green)
+![Badges](https://img.shields.io/badge/Python-purple)
+![Badges](https://img.shields.io/badge/Projeto-Integrador-blue)
 
 Projeto desenvolvido com o objetivo de analisar transações de cartão de crédito e construir um modelo de Machine Learning para identificação de possíveis fraudes.
 
